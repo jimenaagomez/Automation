@@ -1,0 +1,4 @@
+Agregar pausa entre consultas a Gemini (para no chocar con el límite de 10/min) — ajuste chico de código
+Probar la corrida completa con esa pausa (esta sería la corrida #2 que nos queda hoy)
+Envío real de postulaciones (hoy solo detectamos y registramos, no hacemos clic en "Enviar mi CV" / postular de verdad) — con el límite de 15 que pediste
+Revisar que postulaciones.xlsx y preguntas_pendientes.xlsx queden bien una vez que corra completo
